@@ -169,7 +169,7 @@ Then go back and change your description. Does a more specific brief produce a b
 
 **[Create a domain pattern with AI in rdap.ai](https://rdap.ai/patterns)**
 
-If you'd like to understand more about what the AI produces, the earlier guides explain the underlying ideas:
+## Other guides in this series:
 
 - [Your first domain pattern](/guides/first-domain-pattern/)
 - [Create pronounceable domain names](/guides/pronounceable-domain-names/)
