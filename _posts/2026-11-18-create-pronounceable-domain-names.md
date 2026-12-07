@@ -202,4 +202,9 @@ You now know enough to construct the pattern yourself.
 
 **The bigger idea:** you don't have to invent every possible name. You can define what a plausible name *looks like*, generate the whole set, and spend your time evaluating the results.
 
+## Other guides in this series:
+- [Your first domain pattern](/guides/first-domain-pattern/)
+- [Explore a naming space systematically](/guides/explore-a-naming-space/)
+- [Create domain patterns with AI](/guides/domain-patterns-with-ai/)
+
 [Try a pronounceable-name pattern on rdap.ai](https://rdap.ai/patterns) · [Explore the full DDSL reference](https://ddsl.app/) · [Read the DDSL specification](https://github.com/mrpling/ddsl/blob/main/spec.md)
