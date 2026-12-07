@@ -190,6 +190,9 @@ Choose some words associated with **light, colour, images or lenses**. Define at
 
 Then check the generated domains and choose your five favourites. Can you explain exactly which naming possibilities you included - and which you deliberately excluded?
 
-That's systematic naming research: not hoping the next idea is the one, but understanding the space you've decided to explore.
+## Other guides in this series:
+- [Your first domain pattern](/guides/first-domain-pattern/)
+- [Create pronounceable domain names](/guides/pronounceable-domain-names/)
+- [Create domain patterns with AI](/guides/domain-patterns-with-ai/)
 
 [Try it in rdap.ai](https://rdap.ai/patterns) · [Read the DDSL reference](https://ddsl.app/) · [Read the open DDSL specification](https://github.com/mrpling/ddsl/blob/main/spec.md)
