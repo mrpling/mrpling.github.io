@@ -176,4 +176,9 @@ A pattern begins with a **space of possible names**, generates every combination
 
 Today we went from one domain to 36 with a few braces and commas. The same approach can describe hundreds or even thousands of names.
 
+## Other guides in this series
+- [Create pronounceable domain names](/guides/pronounceable-domain-names/)
+- [Explore a naming space systematically](/guides/explore-a-naming-space/)
+- [Create domain patterns with AI](/guides/domain-patterns-with-ai/)
+
 [Try your own pattern at rdap.ai/patterns](https://rdap.ai/patterns) 
